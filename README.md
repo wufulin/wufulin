@@ -40,16 +40,21 @@ Wu Fulin</a></h1>
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=kubernetes)&nbsp;
 
 ### ⚙️ &nbsp;GitHub Analytics
-| <a href="https://github.com/wufulin"><img align="center" src="https://github-readme-stats.vercel.app/api?username=wufulin&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Wu Fulin's github stats" /></a> | <a href="https://github.com/wufulin"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wufulin&theme=buefy&layout=donut&hide_border=true" /></a> |
-| ------------- | ------------- |
 
-### Top Repositories
-
-<a href="https://github.com/wufulin/AI-Trader">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=wufulin&repo=AI-Trader&theme=buefy" />
-</a>
-<a href="https://github.com/wufulin/yolo-dataset-backend-V2">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=wufulin&repo=yolo-dataset-backend-V2&theme=buefy" />
-</a>
-
-<br />
+<p align="left">
+  <a href="https://github.com/wufulin">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg">
+      <img alt="Wu Fulin's GitHub Stats" src="./assets/github-stats-light.svg" height="196">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/wufulin?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg">
+      <img alt="Most Used Languages" src="./assets/top-langs-light.svg" height="196">
+    </picture>
+  </a>
+</p>
