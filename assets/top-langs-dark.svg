@@ -33,12 +33,12 @@
     <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">3.8%</text>
   </g>
   <g transform="translate(292, 108)">
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#555555" stroke-width="14" stroke-dasharray="135.97 289.03" stroke-dashoffset="0.00" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="65.48 289.03" stroke-dashoffset="-137.17" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#438eff" stroke-width="14" stroke-dasharray="40.13 289.03" stroke-dashoffset="-203.86" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#f34b7d" stroke-width="14" stroke-dasharray="16.41 289.03" stroke-dashoffset="-245.18" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="13.96 289.03" stroke-dashoffset="-262.80" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#6E4C13" stroke-width="14" stroke-dasharray="9.87 289.03" stroke-dashoffset="-277.95" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#555555" stroke-width="14" stroke-dasharray="136.03 289.03" stroke-dashoffset="0.00" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="65.43 289.03" stroke-dashoffset="-137.23" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#438eff" stroke-width="14" stroke-dasharray="40.09 289.03" stroke-dashoffset="-203.85" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#f34b7d" stroke-width="14" stroke-dasharray="16.47 289.03" stroke-dashoffset="-245.14" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="13.95 289.03" stroke-dashoffset="-262.82" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#6E4C13" stroke-width="14" stroke-dasharray="9.86 289.03" stroke-dashoffset="-277.96" transform="rotate(-90)"/>
     <text x="0" y="4" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">TOP 6</text>
   </g>
 </svg>
