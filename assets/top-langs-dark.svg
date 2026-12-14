@@ -5,27 +5,27 @@
   <g transform="translate(24, 52)">
     <circle cx="5" cy="6" r="4.5" fill="#555555"/>
     <text x="17" y="10" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">C</text>
-    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">47.5%</text>
+    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">47.4%</text>
   </g>
   <g transform="translate(24, 73.5)">
     <circle cx="5" cy="6" r="4.5" fill="#3572A5"/>
     <text x="17" y="10" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Python</text>
-    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">23.1%</text>
+    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">23.0%</text>
   </g>
   <g transform="translate(24, 95)">
     <circle cx="5" cy="6" r="4.5" fill="#438eff"/>
     <text x="17" y="10" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Objective-C</text>
-    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">14.3%</text>
+    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">14.2%</text>
   </g>
   <g transform="translate(24, 116.5)">
     <circle cx="5" cy="6" r="4.5" fill="#f34b7d"/>
     <text x="17" y="10" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">C++</text>
-    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">6.1%</text>
+    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">6.2%</text>
   </g>
   <g transform="translate(24, 138)">
     <circle cx="5" cy="6" r="4.5" fill="#3178c6"/>
     <text x="17" y="10" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">TypeScript</text>
-    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">5.2%</text>
+    <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">5.3%</text>
   </g>
   <g transform="translate(24, 159.5)">
     <circle cx="5" cy="6" r="4.5" fill="#6E4C13"/>
@@ -33,12 +33,12 @@
     <text x="168" y="10" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">3.8%</text>
   </g>
   <g transform="translate(292, 108)">
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#555555" stroke-width="14" stroke-dasharray="136.03 289.03" stroke-dashoffset="0.00" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="65.43 289.03" stroke-dashoffset="-137.23" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#438eff" stroke-width="14" stroke-dasharray="40.09 289.03" stroke-dashoffset="-203.85" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#f34b7d" stroke-width="14" stroke-dasharray="16.47 289.03" stroke-dashoffset="-245.14" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="13.95 289.03" stroke-dashoffset="-262.82" transform="rotate(-90)"/>
-    <circle cx="0" cy="0" r="46" fill="none" stroke="#6E4C13" stroke-width="14" stroke-dasharray="9.86 289.03" stroke-dashoffset="-277.96" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#555555" stroke-width="14" stroke-dasharray="135.86 289.03" stroke-dashoffset="0.00" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="65.27 289.03" stroke-dashoffset="-137.06" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#438eff" stroke-width="14" stroke-dasharray="39.95 289.03" stroke-dashoffset="-203.53" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#f34b7d" stroke-width="14" stroke-dasharray="16.73 289.03" stroke-dashoffset="-244.67" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="14.20 289.03" stroke-dashoffset="-262.60" transform="rotate(-90)"/>
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#6E4C13" stroke-width="14" stroke-dasharray="9.82 289.03" stroke-dashoffset="-278.00" transform="rotate(-90)"/>
     <text x="0" y="4" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">TOP 6</text>
   </g>
 </svg>
