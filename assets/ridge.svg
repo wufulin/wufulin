@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="126" viewBox="0 0 900 126" role="img">
+<title>暮色里的小屋</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+<circle cx="720" cy="79" r="49" fill="#ffbe78"/><circle cx="720" cy="79" r="38" fill="#ff9b63"/><path stroke="#ebb9b4" stroke-width="3" d="M596 43h65m9 0h30m19 14h104M31 57h83m13 0h36M470 76h98"/><path fill="#cbd9fa" d="M0 77 80 37 168 64 261 34 357 75 429 57 507 86 588 51 665 78 796 42 900 71V126H0Z"/><path fill="#9dbaf6" d="M0 56 125 86 219 57 310 84 401 72 489 98 561 64 691 91 772 66 900 85V126H0Z"/><path fill="#6388d0" d="M0 91 77 76 193 99 314 85 400 110 542 82 638 108 714 94 785 102 900 62V126H0Z"/>
+<g transform="translate(541 82)"><path fill="#fff0d4" d="M-10 1v-13h19V1Z"/><path fill="#db6544" d="M-14-11l13-11 14 11Z"/><path fill="#48609b" d="M-5 1v-8h4v8Z"/><path fill="#fcbe5a" d="M2-7h4v5H2Z"/></g>
+<g fill="#355897"><path transform="translate(36 95) scale(0.65)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(53 95) scale(0.89)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(63 95) scale(1.13)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(76 95) scale(0.65)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(186 107) scale(0.89)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(195 107) scale(1.13)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(732 107) scale(0.65)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(741 107) scale(0.89)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(759 107) scale(1.13)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(777 107) scale(0.65)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(842 81) scale(0.89)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path transform="translate(869 81) scale(1.13)" d="M-8-9l8-22 8 22H5l6 9H-11l6-9Z"/><path d="M0 88 99 94 197 102 267 97 343 107 473 116 579 99 682 114 779 104 900 75V126H0Z"/></g>
+</svg>

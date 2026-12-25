@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" role="img">
+<title>一些作品 · selected work</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+<defs><pattern id="wave" width="42" height="10" patternUnits="userSpaceOnUse">
+  <path d="M0 5Q5 0 10.5 5T21 5T31.5 5T42 5" stroke="var(--blue)" stroke-width="1.5" fill="none"/>
+</pattern></defs>
+<g transform="translate(0 47)">
+  <text class="zh" y="7" font-size="24" font-weight="700" letter-spacing="3">一些作品</text>
+  <text class="note" x="124" y="6" font-size="19">selected work</text>
+  <rect x="262" transform="translate(0 -5)" width="580" height="10" fill="url(#wave)"/>
+  <g transform="translate(840 -21)"><g transform="translate(14 6) scale(1.45)"><g transform="scale(1)" shape-rendering="crispEdges"><path fill="#f79c3f" d="M12 0h1v1H12ZM9 1h2v1H9ZM14 1h1v1H14ZM8 2h2v1H8ZM14 2h2v1H14ZM5 3h2v1H5ZM9 3h1v1H9ZM13 3h1v1H13ZM16 3h3v1H16ZM4 4h1v1H4ZM10 4h1v1H10ZM12 4h1v1H12ZM18 4h2v1H18ZM4 5h2v1H4ZM10 5h2v1H10ZM19 5h1v1H19ZM5 6h2v1H5ZM9 6h2v1H9ZM14 6h4v1H14ZM2 7h1v1H2ZM6 7h3v1H6ZM11 7h2v1H11ZM14 7h1v1H14ZM20 7h1v1H20ZM3 8h1v1H3ZM6 8h2v1H6ZM14 8h2v1H14ZM21 8h1v1H21ZM4 9h1v1H4ZM7 9h1v1H7ZM14 9h1v1H14ZM18 9h2v1H18ZM6 10h3v1H6ZM13 10h2v1H13ZM16 10h2v1H16ZM3 11h1v1H3ZM9 11h5v1H9ZM18 11h2v1H18ZM3 12h2v1H3ZM10 12h1v1H10ZM5 13h2v1H5ZM9 13h3v1H9ZM16 13h3v1H16ZM8 14h2v1H8ZM12 14h3v1H12ZM9 15h1v1H9ZM12 15h2v1H12ZM10 16h2v1H10Z"/><path fill="#ffca71" d="M11 1h3v1H11ZM10 2h1v1H10ZM12 2h2v1H12ZM7 3h2v1H7ZM10 3h3v1H10ZM14 3h2v1H14ZM5 4h5v1H5ZM11 4h1v1H11ZM13 4h5v1H13ZM6 5h4v1H6ZM12 5h7v1H12ZM7 6h2v1H7ZM11 6h3v1H11ZM3 7h3v1H3ZM15 7h4v1H15ZM4 8h2v1H4ZM11 8h1v1H11ZM16 8h4v1H16ZM5 9h2v1H5ZM9 9h2v1H9ZM12 9h2v1H12ZM15 9h3v1H15ZM10 10h3v1H10ZM15 10h1v1H15ZM4 11h5v1H4ZM14 11h4v1H14ZM5 12h5v1H5ZM11 12h9v1H11ZM7 13h2v1H7ZM12 13h4v1H12ZM10 14h2v1H10ZM10 15h2v1H10Z"/><path fill="#d35a32" d="M7 2h1v1H7ZM17 2h1v1H17ZM4 3h1v1H4ZM19 3h1v1H19ZM1 6h4v1H1ZM18 6h2v1H18ZM1 7h1v1H1ZM9 7h2v1H9ZM13 7h1v1H13ZM19 7h1v1H19ZM2 8h1v1H2ZM20 8h1v1H20ZM3 9h1v1H3ZM20 9h1v1H20ZM3 10h3v1H3ZM18 10h1v1H18ZM2 11h1v1H2ZM20 11h1v1H20ZM2 12h1v1H2ZM20 12h1v1H20ZM4 13h1v1H4ZM19 13h1v1H19ZM5 14h3v1H5ZM15 14h2v1H15ZM14 15h1v1H14ZM9 16h1v1H9ZM12 16h1v1H12Z"/><path fill="#345ddb" d="M11 2h1v1H11Z"/><path fill="#fffdf5" d="M8 8h2v1H8ZM12 8h2v1H12Z"/><path fill="#ffe7b2" d="M10 8h1v1H10ZM8 9h1v1H8ZM11 9h1v1H11ZM9 10h1v1H9Z"/></g></g>
+<path d="M30 32v7M29 38C19 28 18 31 12 32q6 8 17 6M32 37q4-10 14-8-4 8-14 8" fill="#598e77" stroke="#598e77"/></g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="117" viewBox="0 0 420 117" role="img">
+<title>Fluffyland · 歪一歪头，就能看清爪子离玩偶还有多远。 Lean to peek around the prizes in a glasses-free 3D claw machine.</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+<text x="1" y="29" class="blue" font-size="17" font-style="italic">04.</text>
+<text x="33" y="30" font-weight="bold" font-size="22">Fluffyland</text>
+<path d="M164 24H320" stroke="var(--muted)" stroke-width="2" stroke-dasharray=".1 7" stroke-linecap="round" opacity=".7"/>
+<text class="note" x="395" y="29" text-anchor="end" font-size="17">Three.js</text><path transform="translate(404 16)" d="M1 13 13 1M3 1h10v10" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="zh" x="33" y="60" font-size="17">歪一歪头，就能看清爪子离玩偶还有多远。</text>
+<text class="note" x="33" y="83" font-size="16">Lean to peek around the prizes in a</text>
+<text class="note" x="33" y="104" font-size="16">glasses-free 3D claw machine.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="183" viewBox="0 0 420 183" role="img">
+<title>写代码的日子，都记在这里。Read the journal · 保持好奇，下一站见。Franklin</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+@media (prefers-reduced-motion: no-preference) {
+    @keyframes bob { 50% { transform:translate(2px,-4px) } }
+    .tiny { animation:bob 4.6s ease-in-out infinite }
+  }
+</style>
+<text class="zh" y="21" font-size="14">写代码的日子，都记在这里。</text>
+<text class="blue" x="398" y="21" font-style="italic" text-anchor="end" font-size="15">Read the journal</text><path transform="translate(405 8)" d="M1 13 13 1M3 1h10v10" stroke="var(--blue)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(210 51) scale(0.83)">
+  <g class="tiny"><g transform="translate(-54 0) scale(.9)"><path class="shine" style="animation-delay:-0s" d="M20 16q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6" fill="var(--blue)"/><path class="shine" style="animation-delay:-1s" d="M95 9q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4" fill="#f5a456"/><g transform="translate(36 4) rotate(-8 23 19)"><path fill="#a3c1ff" d="M1 8 49 1 22 35 18 21Z"/><path fill="#4e71ef" d="M1 8 49 1 18 21Z"/><path fill="#294aca" d="M18 21 49 1 21 25 22 35Z"/><path fill="#759afe" d="M49 1 31 36 21 25Z"/></g></g></g>
+  <text class="zh" y="67" font-size="19" font-weight="600" letter-spacing="3.8" text-anchor="middle">保持好奇，下一站见。</text>
+  <g transform="translate(-111 72) scale(.89)" color="var(--ink)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 40C-4 28 61 14 97 17S156 29 183 4M83 20C59 34 36 85 22 87S34 64 64 55S123 48 108 42S45 49 30 53"/>
+<path d="M62 71Q78 50 82 52Q85 53 74 64Q94 43 98 51L96 55Q93 59 109 52Q104 48 94 60T104 60L113 52Q93 76 123 52L117 63Q142 40 132 55T143 55L162 31 137 64C143 55 163 43 153 54L145 57Q149 71 164 54Q186 28 181 26T157 57Q152 69 171 54Q161 69 176 60L184 52 177 63Q202 42 193 55T213 55Q224 47 222 53" />
+<path d="M175 47l2-2M78 78Q163 60 239 63" stroke-width="1.8"/>
+</g></g>
+</g>
+</svg>
