@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255" role="img">
+<title>过去一年每周的 GitHub 贡献，合计 632 次</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+
+<defs>
+  <linearGradient id="plot" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="var(--blue)"/><stop offset="1" stop-color="var(--blue)" stop-opacity=".12"/>
+  </linearGradient>
+  <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+    <path d="M0 0h4" stroke="var(--blue)" opacity=".33" stroke-width="1.5"/>
+  </pattern>
+  <path id="area" d="M3 154C12 154 12 154 20 154C29 154 29 154 37 154C46 154 46 154 55 154C64 154 64 129 72 129C81 129 81 93 89 93C98 93 98 145 106 145C115 145 115 112 123 112C132 112 132 148 141 148C150 148 150 146 158 146C167 146 167 154 175 154C184 154 184 154 192 154C201 154 201 154 209 154C218 154 218 146 227 146C236 146 236 148 244 148C253 148 253 154 261 154C270 154 270 153 278 153C287 153 287 150 295 150C304 150 304 150 312 150C321 150 321 153 330 153C339 153 339 154 347 154C356 154 356 139 364 139C373 139 373 116 381 116C390 116 390 151 398 151C407 151 407 154 416 154C425 154 425 154 433 154C442 154 442 140 450 140C459 140 459 131 467 131C476 131 476 154 484 154C493 154 493 150 502 150C511 150 511 152 519 152C528 152 528 79 536 79C545 79 545 154 553 154C562 154 562 154 570 154C579 154 579 154 588 154C597 154 597 153 605 153C614 153 614 154 622 154C631 154 631 154 639 154C648 154 648 154 656 154C665 154 665 154 674 154C683 154 683 154 691 154C700 154 700 154 708 154C717 154 717 148 725 148C734 148 734 128 742 128C751 128 751 154 759 154C768 154 768 154 777 154C786 154 786 150 794 150C803 150 803 154 811 154C820 154 820 153 828 153C837 153 837 128 845 128C854 128 854 41 863 41C872 41 872 67 880 67C889 67 889 143 897 143V161H3Z"/>
+</defs>
+<g transform="scale(1.8)">
+  <text y="27" font-size="20"><tspan font-size="27">632</tspan> 次贡献 <tspan class="blue">·</tspan> <tspan class="note" font-size="17">contributions on GitHub</tspan></text>
+</g>
+<g transform="translate(0 48)">
+  <use href="#area" fill="url(#plot)"/><use href="#area" fill="url(#hatch)"/>
+  <path d="M3 154C12 154 12 154 20 154C29 154 29 154 37 154C46 154 46 154 55 154C64 154 64 129 72 129C81 129 81 93 89 93C98 93 98 145 106 145C115 145 115 112 123 112C132 112 132 148 141 148C150 148 150 146 158 146C167 146 167 154 175 154C184 154 184 154 192 154C201 154 201 154 209 154C218 154 218 146 227 146C236 146 236 148 244 148C253 148 253 154 261 154C270 154 270 153 278 153C287 153 287 150 295 150C304 150 304 150 312 150C321 150 321 153 330 153C339 153 339 154 347 154C356 154 356 139 364 139C373 139 373 116 381 116C390 116 390 151 398 151C407 151 407 154 416 154C425 154 425 154 433 154C442 154 442 140 450 140C459 140 459 131 467 131C476 131 476 154 484 154C493 154 493 150 502 150C511 150 511 152 519 152C528 152 528 79 536 79C545 79 545 154 553 154C562 154 562 154 570 154C579 154 579 154 588 154C597 154 597 153 605 153C614 153 614 154 622 154C631 154 631 154 639 154C648 154 648 154 656 154C665 154 665 154 674 154C683 154 683 154 691 154C700 154 700 154 708 154C717 154 717 148 725 148C734 148 734 128 742 128C751 128 751 154 759 154C768 154 768 154 777 154C786 154 786 150 794 150C803 150 803 154 811 154C820 154 820 153 828 153C837 153 837 128 845 128C854 128 854 41 863 41C872 41 872 67 880 67C889 67 889 143 897 143" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="shine" style="animation-delay:-0s" d="M863 19q0 8 8 8q-8 0 -8 8q0 -8 -8 -8q8 0 8 -8" fill="var(--blue)"/><path class="shine" style="animation-delay:-0.64s" d="M536 58q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7" fill="var(--blue)"/><path class="shine" style="animation-delay:-1.28s" d="M89 73q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6" fill="var(--blue)"/>
+  <path d="M3 161h894" stroke="var(--blue)" opacity=".55"/>
+  <text class="note" x="132" y="196" text-anchor="middle" font-size="29">Feb</text>
+  <text class="note" x="278" y="196" text-anchor="middle" font-size="29">Apr</text>
+  <text class="note" x="433" y="196" text-anchor="middle" font-size="29">Jun</text>
+  <text class="note" x="579" y="196" text-anchor="middle" font-size="29">Aug</text>
+  <text class="note" x="725" y="196" text-anchor="middle" font-size="29">Oct</text>
+  <text class="note" x="865" y="196" text-anchor="middle" font-size="29">Dec</text>
+</g>
+</svg>

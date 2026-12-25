@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" role="img">
+<title>夜航手记 · night flight</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+<defs><pattern id="wave" width="42" height="10" patternUnits="userSpaceOnUse">
+  <path d="M0 5Q5 0 10.5 5T21 5T31.5 5T42 5" stroke="var(--blue)" stroke-width="1.5" fill="none"/>
+</pattern></defs>
+<g transform="translate(0 47)">
+  <text class="zh" y="7" font-size="24" font-weight="700" letter-spacing="3">夜航手记</text>
+  <text class="note" x="124" y="6" font-size="19">night flight</text>
+  <rect x="262" transform="translate(0 -5)" width="580" height="10" fill="url(#wave)"/>
+  <g transform="translate(840 -21)"><path d="M30 5a16 16 0 1 0 17 23A17 17 0 0 1 30 5" fill="#ffb651"/><path class="shine" style="animation-delay:-0s" d="M43 5q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7" fill="var(--blue)"/><path class="shine" style="animation-delay:-1s" d="M53 16.2q0 3.8 3.8 3.8q-3.8 0 -3.8 3.8q0 -3.8 -3.8 -3.8q3.8 0 3.8 -3.8" fill="var(--blue)"/><path class="shine" style="animation-delay:-0.6s" d="M11 5q0 3 3 3q-3 0 -3 3q0 -3 -3 -3q3 0 3 -3" fill="#fea452"/></g>
+</g>
+</svg>

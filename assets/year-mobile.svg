@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="66" viewBox="0 0 420 66" role="img">
+<title>这一年 · the past year</title>
+<style>
+  :root { --ink:#192334; --muted:#596579; --blue:#3c61ee; --line:#bcc8db; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#edf1fa; --muted:#a9b8d0; --blue:#86a5ff; --line:#48546c; }
+  }
+  text { fill:var(--ink); font-family:Georgia,"Times New Roman","Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  .note { fill:var(--muted); font-style:italic; }
+  .blue { fill:var(--blue); }
+  .zh { font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif; }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes twinkle { 50% { opacity:.25 } }
+    .shine { animation:twinkle 3.3s ease-in-out infinite; }
+  }
+
+</style>
+<defs><pattern id="wave" width="42" height="10" patternUnits="userSpaceOnUse">
+  <path d="M0 5Q5 0 10.5 5T21 5T31.5 5T42 5" stroke="var(--blue)" stroke-width="1.5" fill="none"/>
+</pattern></defs>
+<g transform="translate(0 37)">
+  <text class="zh" y="7" font-size="21" font-weight="700" letter-spacing="3">这一年</text>
+  <text class="note" x="88" y="6" font-size="17">the past year</text>
+  <rect x="209" transform="translate(0 -5)" width="171" height="10" fill="url(#wave)"/>
+  <g transform="translate(378 -15) scale(.7)"><g transform="rotate(-22 30 20)"><circle cx="30" cy="21" r="13" fill="#698cff"/><path d="M18 16q11 5 24 0m-22 13q10-5 21-2" stroke="#afceff" stroke-width="3" fill="none"/><path d="M17 18C-8 25 25 28 47 25S51 19 43 18" stroke="#f3a248" fill="none" stroke-width="2.4"/></g><path class="shine" style="animation-delay:-0s" d="M49 3q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4" fill="var(--blue)"/><path class="shine" style="animation-delay:-0.8s" d="M11 29q0 3 3 3q-3 0 -3 3q0 -3 -3 -3q3 0 3 -3" fill="#efa552"/></g>
+</g>
+</svg>

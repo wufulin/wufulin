@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { contributions } from './contributions.mjs';
 
 const USERNAME = process.env.GITHUB_USERNAME || 'wufulin';
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -18,6 +19,7 @@ query($login: String!) {
       restrictedContributionsCount
       contributionCalendar {
         totalContributions
+        weeks { contributionDays { date contributionCount } }
       }
     }
     repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) {
@@ -44,6 +46,7 @@ query($login: String!) {
 async function fetchStats() {
   const res = await fetch('https://api.github.com/graphql', {
     method: 'POST',
+    signal: AbortSignal.timeout(30000),
     headers: {
       Authorization: `Bearer ${TOKEN}`,
       'Content-Type': 'application/json',
@@ -99,6 +102,7 @@ async function fetchStats() {
   const grade = score >= 85 ? 'A+' : score >= 70 ? 'A' : score >= 55 ? 'B+' : 'B';
 
   return {
+    calendar: u.contributionsCollection.contributionCalendar,
     name: u.name || USERNAME,
     totalStars,
     totalContributions,
@@ -256,10 +260,14 @@ function buildTopLangsSvg(stats, theme) {
 }
 
 async function main() {
-  const stats = await fetchStats();
+  const { calendar, ...stats } = await fetchStats();
+  const wide = contributions(calendar, false);
+  const mobile = contributions(calendar, true);
   const outDir = path.resolve(process.cwd(), 'assets');
   fs.mkdirSync(outDir, { recursive: true });
 
+  fs.writeFileSync(path.join(outDir, 'contributions.svg'), wide);
+  fs.writeFileSync(path.join(outDir, 'contributions-mobile.svg'), mobile);
   for (const theme of ['light', 'dark']) {
     fs.writeFileSync(path.join(outDir, `github-stats-${theme}.svg`), buildStatsSvg(stats, theme));
     fs.writeFileSync(path.join(outDir, `top-langs-${theme}.svg`), buildTopLangsSvg(stats, theme));
